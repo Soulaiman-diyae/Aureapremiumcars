@@ -190,6 +190,11 @@ function build() {
     let h = read(DIR[l] + 'index.html');
     h = h.replace(/(<nav class="foot-col foot-cars"[^>]*><h2[^>]*>[^<]*<\/h2>)[\s\S]*?(<\/nav>)/, (_, a, b) => a + cars.map(c => `<a class="body-6" href="voitures/${c.slug}.html">${esc(latin(c))}</a>`).join('') + b);
     h = h.replace(/"makesOffer": \[[\s\S]*?\]\}(?=<\/script>)/, '"makesOffer": ' + JSON.stringify(cars.map(c => ({ '@type': 'Offer', itemOffered: { '@type': 'Car', name: latin(c), brand: { '@type': 'Brand', name: c.make } } }))).replace(/</g, '\\u003c') + '}');
+    // plain HTML list of the cars inside #grid, with links to their pages: what search engines read first.
+    // The script swaps it for the interactive cards, and ".js .ssr" hides it whenever scripts run.
+    const sub = c => [c.year, t(c.color, l), isNew(c) ? W.fresh[l] : c.km ? `${thousands(c.km, l)} ${W.km[l]}` : ''].filter(Boolean).map(esc).join(' · ');
+    const ssr = '<!--ssr-->' + cars.map(c => `<a class="car ssr" href="voitures/${c.slug}.html"><div class="car-img has-photo"><img src="${(l === 'fr' ? '' : '../') + sized(c.photos[0].file, 800)}" width="800" height="800" alt="${esc(altOf(c, 0, l))}" loading="lazy" decoding="async" /></div><div class="car-body"><div><p class="make caption-4">${esc(c.make)}</p><h3 class="heading-6">${esc(nm(c, l))}</h3><p class="sub body-6">${sub(c)}</p></div></div></a>`).join('') + '<!--/ssr-->';
+    h = /<!--ssr-->[\s\S]*?<!--\/ssr-->/.test(h) ? h.replace(/<!--ssr-->[\s\S]*?<!--\/ssr-->/, () => ssr) : h.replace(/(<div class="grid" id="grid"[^>]*>)(<\/div>)/, (_, a, b) => a + ssr + b);
     write(DIR[l] + 'index.html', h);
   }
   // sitemap.xml: every page in the four languages, so search engines find them all at https://aureapremiumcars.com
