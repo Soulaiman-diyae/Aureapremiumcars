@@ -39,7 +39,7 @@ const TXT = {
   fr: {
     core: (N, Y, fresh) => fresh && Y ? `${N} neuf ${Y}` : Y ? `${N} ${Y}` : N,
     sale: ' à vendre à Tanger', city: ' à Tanger',
-    desc: (core, color) => `${core} à vendre à Tanger, Maroc, chez Aurea Premium Cars.${color ? ' ' + color + '.' : ''} Toutes les photos et la fiche technique complète, prix sur demande par WhatsApp.`,
+    desc: (core, color) => `${core} à vendre à Tanger chez Aurea Premium Cars.${color ? ' ' + color + '.' : ''} Photos, fiche technique et prix sur WhatsApp.`,
     lead: (c, N, p) => `${N} disponible dans notre showroom Aurea Premium Cars, avenue Moulay Rachid à Tanger.` + (p.engine ? ` Moteur : ${lc(p.engine)}${c.hp ? `, ${c.hp} ch` : ''}.` : '') + (p.gearbox ? ` Boîte de vitesses : ${lc(p.gearbox)}.` : '') + (p.interior ? ` Intérieur : ${lc(p.interior)}.` : '') + (p.equipment ? ` Équipement : ${lc(p.equipment)}.` : '') + (isNew(c) ? (c.year ? ` Voiture neuve, modèle ${c.year}.` : ' Voiture neuve.') : c.km ? ` Kilométrage : ${thousands(c.km, 'fr')} km.` : '') + ' Demandez le prix sur WhatsApp et réservez une visite pour la voir sur place.',
     wa: N => `Bonjour, je souhaite connaître le prix et voir cette voiture : ${N}.`,
     alt: (N, i) => `${N}, photo ${i}, chez Aurea Premium Cars à Tanger`,
@@ -49,7 +49,7 @@ const TXT = {
   ar: {
     core: (N, Y, fresh) => fresh && Y ? `${N} جديدة ${Y}` : Y ? `${N} ${Y}` : N,
     sale: ' للبيع في طنجة', city: ' في طنجة',
-    desc: (core, color) => `${core} للبيع في طنجة، المغرب، لدى Aurea Premium Cars.${color ? ' ' + color + '.' : ''} كل الصور والمواصفات الكاملة، والسعر عند الطلب عبر واتساب.`,
+    desc: (core, color) => `${core} للبيع في طنجة لدى Aurea Premium Cars.${color ? ' ' + color + '.' : ''} الصور والمواصفات الكاملة والسعر عبر واتساب.`,
     lead: (c, N, p) => `${N} متوفرة في معرض Aurea Premium Cars، شارع مولاي رشيد في طنجة.` + (p.engine ? ` المحرك: ${p.engine}${c.hp ? `, ${c.hp} حصان` : ''}.` : '') + (p.gearbox ? ` ناقل الحركة: ${p.gearbox}.` : '') + (p.interior ? ` المقصورة: ${p.interior}.` : '') + (p.equipment ? ` التجهيزات: ${p.equipment}.` : '') + (isNew(c) ? (c.year ? ` سيارة جديدة، موديل ${c.year}.` : ' سيارة جديدة.') : c.km ? ` الكيلومترات: ${thousands(c.km, 'ar')} كم.` : '') + ' اسأل عن السعر عبر واتساب واحجز زيارة لمعاينتها.',
     wa: (N, c) => `مرحبًا، أود معرفة سعر ${latin(c)} ومعاينتها.`,
     alt: (N, i) => `${N}, صورة ${i}, لدى Aurea Premium Cars في طنجة`,
@@ -59,7 +59,7 @@ const TXT = {
   en: {
     core: (N, Y, fresh) => fresh && Y ? `New ${Y} ${N}` : Y ? `${Y} ${N}` : N,
     sale: ' for sale in Tangier', city: ' in Tangier',
-    desc: (core, color) => `${core} for sale in Tangier, Morocco, at Aurea Premium Cars.${color ? ' ' + color + '.' : ''} See every photo and the full spec sheet, then ask for the price on WhatsApp.`,
+    desc: (core, color) => `${core} for sale in Tangier at Aurea Premium Cars.${color ? ' ' + color + '.' : ''} Photos, full specs and price on WhatsApp.`,
     lead: (c, N, p) => `The ${N} is on the showroom floor at Aurea Premium Cars on Av. Moulay Rachid in Tangier.` + (p.engine ? ` Engine: ${p.engine}${c.hp ? `, ${c.hp} hp` : ''}.` : '') + (p.gearbox ? ` Gearbox: ${p.gearbox}.` : '') + (p.interior ? ` Interior: ${p.interior}.` : '') + (p.equipment ? ` Equipment: ${p.equipment}.` : '') + (isNew(c) ? (c.year ? ` This is a new ${c.year} car.` : ' This is a new car.') : c.km ? ` Mileage: ${thousands(c.km, 'en')} km.` : '') + ' Ask on WhatsApp for the price and book a visit to see it in person.',
     wa: N => `Hello, I would like the price and a viewing for the ${N}.`,
     alt: (N, i) => `${N}, photo ${i}, at Aurea Premium Cars in Tangier`,
@@ -69,7 +69,7 @@ const TXT = {
   es: {
     core: (N, Y, fresh) => fresh && Y ? `${N} nuevo ${Y}` : Y ? `${N} ${Y}` : N,
     sale: ' en venta en Tánger', city: ' en Tánger',
-    desc: (core, color) => `${core} en venta en Tánger, Marruecos, en Aurea Premium Cars.${color ? ' ' + color + '.' : ''} Todas las fotos y la ficha técnica completa; pide el precio por WhatsApp.`,
+    desc: (core, color) => `${core} en venta en Tánger en Aurea Premium Cars.${color ? ' ' + color + '.' : ''} Fotos, ficha técnica y precio por WhatsApp.`,
     lead: (c, N, p) => `El ${N} está en exposición en Aurea Premium Cars, en la Av. Moulay Rachid de Tánger.` + (p.engine ? ` Motor: ${p.engine}${c.hp ? `, ${c.hp} CV` : ''}.` : '') + (p.gearbox ? ` Caja de cambios: ${p.gearbox}.` : '') + (p.interior ? ` Interior: ${p.interior}.` : '') + (p.equipment ? ` Equipamiento: ${p.equipment}.` : '') + (isNew(c) ? (c.year ? ` Es un coche nuevo, modelo ${c.year}.` : ' Es un coche nuevo.') : c.km ? ` Kilometraje: ${thousands(c.km, 'es')} km.` : '') + ' Pide el precio por WhatsApp y reserva una visita para verlo en persona.',
     wa: N => `Hola, quisiera saber el precio y ver el ${N}.`,
     alt: (N, i) => `${N}, foto ${i}, en Aurea Premium Cars, Tánger`,
@@ -102,7 +102,12 @@ function siteCar(c, l) {
 function carPage(c, l, data, T) {
   const X = TXT[l], L = T[l].labels, N = nm(c, l), up = l === 'fr' ? '../' : '../../';
   const p = { engine: t(c.engine, l), gearbox: t(c.gearbox, l), interior: t(c.interior, l), equipment: t(c.equipment, l) };
-  const core = X.core(N, c.year, isNew(c)), title = core + X.sale, desc = X.desc(core, t(c.color, l)), lead = X.lead(c, N, p);
+  const core = X.core(N, c.year, isNew(c)), title = core + X.sale, lead = X.lead(c, N, p);
+  // search-result title and description: the longest version that Google shows in full (60 / 160 characters)
+  const fit = (list, max) => list.find(x => [...x].length <= max) || list[list.length - 1];
+  const tag = fit([title + ' | Aurea Premium Cars', title + ' | Aurea', title, N + X.sale + ' | Aurea', N + X.sale], 60);
+  const desc = fit([X.desc(core, t(c.color, l)), X.desc(core, ''), X.desc(N, '')], 160);
+  const SITE = 'https://aureapremiumcars.com/', url = SITE + DIR[l] + `voitures/${c.slug}.html`;
   const wa = `https://wa.me/${data.settings.whatsapp}?text=${encodeURIComponent(X.wa(N, c))}`;
   const ask = W.ask[l], v = x => esc(x || ask);
   const ld = JSON.parse(JSON.stringify(T[l].jsonld)), car = ld[0];
@@ -112,6 +117,10 @@ function carPage(c, l, data, T) {
   c.year ? car.vehicleModelDate = String(c.year) : delete car.vehicleModelDate;
   !isNew(c) && c.km ? car.mileageFromOdometer = { '@type': 'QuantitativeValue', value: c.km, unitCode: 'KMT' } : delete car.mileageFromOdometer;
   car.itemCondition = isNew(c) ? 'https://schema.org/NewCondition' : 'https://schema.org/UsedCondition';
+  car.url = url; car.image = c.photos.slice(0, 3).map(ph => SITE + ph.file); if (car.offers) car.offers.url = url;
+  const home = (T[l].crumbs.match(/<a [^>]*>([^<]*)<\/a>/) || [])[1] || 'Aurea Premium Cars';
+  ld.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: home, item: SITE + DIR[l] }, { '@type': 'ListItem', position: 2, name: N, item: url }] });
   const img = f => up + f, first = c.photos[0].file;
   const thumbs = c.photos.map((ph, i) => `<a class="thumb" href="${img(ph.file)}"${i ? '' : ' aria-current="true"'}><img src="${img(sized(ph.file, 160))}" width="160" height="160" alt="${esc(altOf(c, i, l))}" loading="lazy" decoding="async" /></a>`).join('');
   const row = (k, val) => `<div><dt class="body-6">${L.dt[k]}</dt><dd class="body-5">${val}</dd></div>`;
@@ -140,7 +149,7 @@ function carPage(c, l, data, T) {
   </div>
   ${others ? `<section class="cp-more" aria-labelledby="moreT"><h2 class="heading-3" id="moreT">${L.more}</h2><div class="cp-grid">${others}</div></section>` : ''}
 `;
-  const fill = s => s.split('{{TITLE}}').join(esc(title + ' | Aurea Premium Cars')).split('{{OGTITLE}}').join(esc(title)).split('{{DESC}}').join(esc(desc))
+  const fill = s => s.split('{{TITLE}}').join(esc(tag)).split('{{OGIMG}}').join(SITE + first).split('{{OGALT}}').join(esc(altOf(c, 0, l))).split('{{OGTITLE}}').join(esc(title)).split('{{DESC}}').join(esc(desc))
     .split('{{JSONLD}}').join(JSON.stringify(ld).replace(/</g, '\\u003c')).split('{{SLUG}}').join(c.slug).split('{{WA}}').join(wa);
   return fill(T[l].pre) + main + fill(T[l].post);
 }

@@ -1030,121 +1030,355 @@
    "kw": "مرسيدس-بنز مرسيدس",
    "photos": [
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp438dl.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-face-avant.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, vue de face avec la calandre étoilée, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, منظر أمامي مع الشبكة المرصعة بالنجوم, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, front view with the star-pattern grille, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, vista frontal con la parrilla de estrellas, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp4kyuz.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-avant-trois-quarts-gauche.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, vue trois-quarts avant gauche, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, منظر أمامي جانبي من اليسار, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, front three-quarter view from the left, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, vista tres cuartos delantera izquierda, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp521gr.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-avant-trois-quarts-droit.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, vue trois-quarts avant droite, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, منظر أمامي جانبي من اليمين, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, front three-quarter view from the right, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, vista tres cuartos delantera derecha, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp5gy83.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-profil.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, vue de profil, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, منظر جانبي, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, side view, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, vista lateral, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp5wrcm.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-arriere-trois-quarts-gauche.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, vue trois-quarts arrière gauche, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, منظر خلفي جانبي من اليسار, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, rear three-quarter view from the left, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, vista tres cuartos trasera izquierda, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp6br77.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-arriere-trois-quarts-droit.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, vue trois-quarts arrière droite, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, منظر خلفي جانبي من اليمين, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, rear three-quarter view from the right, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, vista tres cuartos trasera derecha, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp6r92x.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-face-arriere.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, vue arrière, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, منظر خلفي, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, rear view, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, vista trasera, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp7jcvs.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-monogramme-glc-300-de.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, monogramme GLC 300 de et feu arrière, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, شعار GLC 300 de والمصباح الخلفي, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, GLC 300 de badge and tail light, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, logotipo GLC 300 de y piloto trasero, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp7xpw1.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-badge-4matic.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, badge 4MATIC et feu arrière, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, شعار 4MATIC والمصباح الخلفي, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, 4MATIC badge and tail light, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, logotipo 4MATIC y piloto trasero, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp8eevq.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-jante-noire.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, jante noire multibranches, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, جنط أسود متعدد الأذرع, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, black multi-spoke wheel, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, llanta negra multirradio, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp8qpq8.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-retroviseur-camera.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, rétroviseur avec caméra, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, مرآة جانبية مع كاميرا, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, door mirror with camera, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, retrovisor con cámara, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp96t6q.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-calandre-etoile.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, calandre et étoile Mercedes, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, الشبكة ونجمة مرسيدس, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, grille and Mercedes star, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, parrilla y estrella Mercedes, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp9lv2y.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-toit-panoramique-interieur.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, toit panoramique vu de l'intérieur, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, السقف البانورامي من الداخل, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, panoramic roof from inside, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, techo panorámico desde el interior, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrp9zxsl.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-toit-panoramique.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, toit panoramique, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, السقف البانورامي, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, panoramic roof, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, techo panorámico, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpafr8o.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-poste-de-conduite.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, poste de conduite et sièges rouges, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, مقصورة القيادة والمقاعد الحمراء, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, driver's seat and red seats, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, puesto de conducción y asientos rojos, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpavbd4.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-planche-de-bord-eclairage.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, planche de bord avec éclairage d'ambiance, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, لوحة القيادة مع الإضاءة المحيطة, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, dashboard with ambient lighting, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, salpicadero con iluminación ambiental, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpbeo0f.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-console-centrale.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, console centrale, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, الكونسول الأوسط, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, centre console, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, consola central, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpbuund.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-ecran-central.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, écran tactile central, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, الشاشة اللمسية الوسطى, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, central touchscreen, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, pantalla táctil central, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpcakc2.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-bouton-demarrage.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, bouton de démarrage, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, زر التشغيل, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, start button, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, botón de arranque, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpcoyqk.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-aerations-eclairage.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, aérations avec éclairage d'ambiance, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, فتحات التهوية مع الإضاءة المحيطة, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, air vents with ambient lighting, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, salidas de aire con iluminación ambiental, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpd2m6z.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-plafonnier.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, plafonnier, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, إضاءة السقف, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, overhead console, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, plafón, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpdhmc3.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-haut-parleur-aigus.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, haut-parleur d'aigus, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, مكبر صوت للترددات العالية, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, tweeter, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, altavoz de agudos, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpdwfn2.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-panneau-de-porte-rouge.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, panneau de porte rouge et noir, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, لوحة باب حمراء وسوداء, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, red and black door panel, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, panel de puerta rojo y negro, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpeaq6k.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-commandes-siege.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, commandes électriques de siège, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, أزرار المقعد الكهربائية, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, electric seat controls, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, mandos eléctricos del asiento, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrper76t.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-haut-parleur-porte.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, haut-parleur de porte, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, مكبر صوت الباب, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, door speaker, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, altavoz de la puerta, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpf5mu9.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-commandes-vitres.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, commandes des vitres, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, أزرار النوافذ, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, window controls, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, mandos de las ventanillas, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpflmjj.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-volant-ecrans.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, volant et écrans, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, المقود والشاشات, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, steering wheel and screens, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, volante y pantallas, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpg0s8t.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-commandes-volant.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, commandes au volant, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, أزرار المقود, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, steering wheel controls, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, mandos del volante, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpgf37y.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-commandes-volant-gauche.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, commandes au volant côté gauche, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, أزرار المقود من اليسار, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, left steering wheel controls, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, mandos izquierdos del volante, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpgt6pm.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-commodo.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, commodo et volant, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, ذراع التحكم والمقود, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, stalk and steering wheel, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, palanca y volante, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrph6mne.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-selecteur-vitesses.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, sélecteur de vitesses au volant, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, ذراع ناقل الحركة خلف المقود, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, column gear selector, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, selector de marchas en el volante, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrphmwi6.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-accoudoir-cuir-rouge.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, accoudoir central en cuir rouge, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, مسند الذراع الأوسط من الجلد الأحمر, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, red leather centre armrest, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, reposabrazos central de cuero rojo, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpi157t.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-rangement-avant.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, rangement de la console avant, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, مساحة التخزين في الكونسول الأمامي, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, front console storage, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, hueco de la consola delantera, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpiguif.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-seuil-mercedes-benz.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, seuil de porte Mercedes-Benz, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, عتبة باب مرسيدس-بنز, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, Mercedes-Benz door sill, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, umbral de puerta Mercedes-Benz, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpiv1vx.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-sieges-arriere.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, sièges arrière en cuir rouge et noir, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, مقاعد خلفية من الجلد الأحمر والأسود, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, red and black leather rear seats, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, asientos traseros de cuero rojo y negro, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpj8w6p.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-climatisation-arriere.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, aérations et climatisation arrière, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, فتحات التهوية والتكييف الخلفي, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, rear air vents and climate controls, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, salidas de aire y climatización trasera, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpjoa7w.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-coffre.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, coffre, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, صندوق الأمتعة, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, boot, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, maletero, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpk4dqk.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-poignee-coffre.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, poignée de coffre, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, مقبض صندوق الأمتعة, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, boot handle, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, tirador del maletero, en Aurea Premium Cars, Tánger"
+     }
     },
     {
-     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-mwdrpkimgu.webp"
+     "file": "assets/cars/mercedes-benz-glc-coupe-4matic-noir-tanger-bouton-fermeture-hayon.webp",
+     "alt": {
+      "fr": "Mercedes-Benz GLC Coupé 4MATIC noir, bouton de fermeture du hayon, chez Aurea Premium Cars à Tanger",
+      "ar": "مرسيدس-بنز GLC Coupé 4MATIC سوداء, زر إغلاق الباب الخلفي, لدى Aurea Premium Cars في طنجة",
+      "en": "Black Mercedes-Benz GLC Coupé 4MATIC, tailgate close button, at Aurea Premium Cars in Tangier",
+      "es": "Mercedes-Benz GLC Coupé 4MATIC negro, botón de cierre del portón, en Aurea Premium Cars, Tánger"
+     }
     }
    ]
   },
