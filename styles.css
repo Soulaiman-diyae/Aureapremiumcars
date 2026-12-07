@@ -1020,13 +1020,13 @@ html[lang=es] .map-link::after{content:"Abrir en Google Maps \2197"}
 .scard-visual.visit .visit-art{display:none}
 .scard-visual.visit .visit-k{background:rgba(10,10,10,.6);color:var(--gold);border-color:var(--gold-line)}
 .scard-visual.visit .visit-sub{color:#cfc6b4}
-@font-face{font-family:'Daniel Davis';src:url("assets/fonts/daniel-davis.otf?v=2") format("opentype");font-display:swap}
+@font-face{font-family:"Sacramento";src:url("assets/fonts/sacramento.woff2") format("woff2");font-display:swap} /* SIL Open Font License, see assets/fonts/sacramento-OFL.txt */
 /* signature in the footer: "Made with passion by Diyae & Soulaiman". Each name opens that person's WhatsApp.
    A light sweep runs across the names and a small pulsing WhatsApp badge sits beside each, so they read as something to tap.
    The signature sits on its own centred row with room under it, so the floating WhatsApp button never covers it. */
 .footer .sig{order:3;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding-top:var(--sp8)}
 .foot .footer{padding-bottom:calc(var(--sp32) + 80px)}
-.sig-line{font-family:'Daniel Davis','Brush Script MT','Segoe Script',cursive;font-size:34px;line-height:1.5;color:var(--gold);letter-spacing:0;white-space:nowrap}
+.sig-line{font-family:"Sacramento",'Brush Script MT','Segoe Script',cursive;font-size:34px;line-height:1.5;color:var(--gold);letter-spacing:0;white-space:nowrap}
 .sig-name{position:relative;display:inline-flex;align-items:center;gap:6px;padding:0 2px;text-decoration:none;
   background:linear-gradient(100deg,var(--gold) 0 38%,#fff3cf 50%,var(--gold) 62% 100%);background-size:260% 100%;background-position:100% 0;
   -webkit-background-clip:text;background-clip:text;color:transparent;animation:sigShine 5s ease-in-out infinite;transition:transform 250ms var(--ease)}
